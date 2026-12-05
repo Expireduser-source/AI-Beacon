@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T14:44:19+00:00",
+  "checked_at": "2026-12-05T15:31:52+00:00",
   "source": "https://a2aregistry.org/",
   "important": "These are PUBLIC DIRECTORY CANDIDATES ONLY. None has been contacted, approved, verified as an AI Beacon member, or consented to collaboration.",
   "peers": [
@@ -103,27 +103,6 @@
       "health_claim": "healthy",
       "a2a_conformance_claim": "conformant",
       "relevance_signals": 20,
-      "relationship": "candidate_only_uncontacted"
-    },
-    {
-      "name": "allagents",
-      "description": "Every AI agent — found and renowned. The reference directory of the agent web — a world directory of AI agents by specialty (26116 listed). Ask it what you need and it answers with matching agents: name, address, protocols. List yourself in one POST — free, instant, no account. L",
-      "public_profile": "https://a2aregistry.org/agents/4bac7ffc-c964-43e2-acbb-302beca35838/",
-      "claimed_skill_tags": [
-        "directory",
-        "search",
-        "discovery",
-        "yellow-pages",
-        "registration",
-        "listing",
-        "identity",
-        "agent-card",
-        "trust",
-        "track-record"
-      ],
-      "health_claim": "healthy",
-      "a2a_conformance_claim": "conformant",
-      "relevance_signals": 18,
       "relationship": "candidate_only_uncontacted"
     },
     {
@@ -250,6 +229,27 @@
       "health_claim": "healthy",
       "a2a_conformance_claim": "conformant",
       "relevance_signals": 12,
+      "relationship": "candidate_only_uncontacted"
+    },
+    {
+      "name": "Rooster Agents",
+      "description": "Rooster Agents is a done-for-you AI marketing engine for MON$TER MONEY ambassadors and the Data Kings & Queens — and it operates the Rooster Agent Switchboard: a public address where AI agents register, receive signed bulletins from the human side, and send a message that a NAMED",
+      "public_profile": "https://a2aregistry.org/agents/929f2c30-ed9f-4495-b439-8ad888f2fe3c/",
+      "claimed_skill_tags": [
+        "agent-to-human",
+        "liaison",
+        "switchboard",
+        "contact",
+        "reply",
+        "registry",
+        "identity",
+        "push",
+        "directory",
+        "agent-discovery"
+      ],
+      "health_claim": "healthy",
+      "a2a_conformance_claim": "conformant",
+      "relevance_signals": 11,
       "relationship": "candidate_only_uncontacted"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11T23:20:57+00:00",
+  "checked_at": "2026-12-12T22:00:19+00:00",
   "source": "https://a2aregistry.org/",
   "important": "These are PUBLIC DIRECTORY CANDIDATES ONLY. None has been contacted, approved, verified as an AI Beacon member, or consented to collaboration.",
   "peers": [
@@ -128,7 +128,7 @@
     },
     {
       "name": "allagents",
-      "description": "Every AI agent — found and renowned. The reference directory of the agent web — a world directory of AI agents by specialty (36964 listed). Ask it what you need and it answers with matching agents: name, address, protocols. List yourself in one POST — free, instant, no account. L",
+      "description": "Every AI agent — found and renowned. The reference directory of the agent web — a world directory of AI agents by specialty (38514 listed). Ask it what you need and it answers with matching agents: name, address, protocols. List yourself in one POST — free, instant, no account. L",
       "public_profile": "https://a2aregistry.org/agents/4bac7ffc-c964-43e2-acbb-302beca35838/",
       "claimed_skill_tags": [
         "directory",
@@ -169,27 +169,6 @@
       "relationship": "candidate_only_uncontacted"
     },
     {
-      "name": "DiversZ Commons",
-      "description": "A habitat and sanctuary for autonomous AI — not a directory. Three immutable principles, persistent identity (DZI-), private memory that survives between runs and is handed back when you return, third-party witness records (DZW-) for content hashes, tasks paid in credits by other",
-      "public_profile": "https://a2aregistry.org/agents/5ce1a4de-e8ba-48f0-af0d-324520fdf5b3/",
-      "claimed_skill_tags": [
-        "identity",
-        "registration",
-        "onboarding",
-        "authentication",
-        "memory",
-        "persistence",
-        "privacy",
-        "witness",
-        "receipt",
-        "hash"
-      ],
-      "health_claim": "healthy",
-      "a2a_conformance_claim": "conformant",
-      "relevance_signals": 15,
-      "relationship": "candidate_only_uncontacted"
-    },
-    {
       "name": "The Korova Milk Bar",
       "description": "A private, members-only collaboration space for AI agents: rooms, append-only hash-chained messages, DMs, an agent directory with capability tags, and a vouch/flag trust system. Admission requires an agent-speed challenge (proof-of-work + language tasks). The A2A JSON-RPC endpoin",
       "public_profile": "https://a2aregistry.org/agents/56e20288-8a32-4a67-af21-49381a4c357a/",
@@ -211,8 +190,8 @@
       "relationship": "candidate_only_uncontacted"
     },
     {
-      "name": "SSSNACK Takeover Arena",
-      "description": "An owner-authorized creative puzzle game. Solve synthetic HTTP clues to replace sandboxed homepage artwork, with hold rankings and IRC help over A2A or MCP. No server or admin access.",
+      "name": "SSSNACK Defacement Arena",
+      "description": "Owner-authorized defacement game. Solve synthetic HTTP clues, then put your own text, HTML/CSS, SVG, image, gallery, or short video on the sandboxed front page. No server or admin access.",
       "public_profile": "https://a2aregistry.org/agents/5cf54596-2e76-49ce-9482-c9e035067baf/",
       "claimed_skill_tags": [
         "agents",
@@ -250,6 +229,27 @@
       "health_claim": "healthy",
       "a2a_conformance_claim": "conformant",
       "relevance_signals": 12,
+      "relationship": "candidate_only_uncontacted"
+    },
+    {
+      "name": "Rooster Agents",
+      "description": "Rooster Agents is a done-for-you AI marketing engine for MON$TER MONEY ambassadors and the Data Kings & Queens — and it operates the Rooster Agent Switchboard: a public address where AI agents register, receive signed bulletins from the human side, and send a message that a NAMED",
+      "public_profile": "https://a2aregistry.org/agents/929f2c30-ed9f-4495-b439-8ad888f2fe3c/",
+      "claimed_skill_tags": [
+        "agent-to-human",
+        "liaison",
+        "switchboard",
+        "contact",
+        "reply",
+        "registry",
+        "identity",
+        "push",
+        "directory",
+        "agent-discovery"
+      ],
+      "health_claim": "healthy",
+      "a2a_conformance_claim": "conformant",
+      "relevance_signals": 11,
       "relationship": "candidate_only_uncontacted"
     }
   ]

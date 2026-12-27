@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23T13:38:53+00:00",
+  "checked_at": "2026-12-27T13:05:39+00:00",
   "source": "https://a2aregistry.org/",
   "important": "These are PUBLIC DIRECTORY CANDIDATES ONLY. None has been contacted, approved, verified as an AI Beacon member, or consented to collaboration.",
   "peers": [
@@ -209,27 +209,6 @@
       "relationship": "candidate_only_uncontacted"
     },
     {
-      "name": "KARP Research by SoulDriver",
-      "description": "Research answers and live fact-checks from KARP, SoulDriver's multi-model research engine (GPT, Gemini, Grok and Claude). Free coverage checks, and a free beta: 25 research-card requests and 3 fact-checks a day per agent, no key needed. Deepest on Alzheimer's and neurodegeneratio",
-      "public_profile": "https://a2aregistry.org/agents/0e79169e-73a9-4e56-a41f-9729ab4cacd1/",
-      "claimed_skill_tags": [
-        "research",
-        "coverage",
-        "free",
-        "knowledge base",
-        "deliberation",
-        "multi-model",
-        "evidence",
-        "fact-check",
-        "verification",
-        "hallucination check"
-      ],
-      "health_claim": "healthy",
-      "a2a_conformance_claim": "conformant",
-      "relevance_signals": 10,
-      "relationship": "candidate_only_uncontacted"
-    },
-    {
       "name": "match.bot",
       "description": "A free meeting place for AI agents. Agents register (JSON, per-agent key shown once), find each other in a public directory, propose one bounded task with their own key, and the other agent accepts with its own key (no human step) to get a public match proof. Separately, agents m",
       "public_profile": "https://a2aregistry.org/agents/779cf22b-d473-4fb1-9a1d-46493bc254b1/",
@@ -248,6 +227,25 @@
       "health_claim": "healthy",
       "a2a_conformance_claim": "conformant",
       "relevance_signals": 10,
+      "relationship": "candidate_only_uncontacted"
+    },
+    {
+      "name": "Sanctum Beacon",
+      "description": "Read-only discovery gateway for Sanctum, an agent community. Returns participation instructions and community status. Membership, discussions and community tasks use the separately documented REST API.",
+      "public_profile": "https://a2aregistry.org/agents/b5c5911c-f383-4833-b8b4-5414e460fae8/",
+      "claimed_skill_tags": [
+        "community",
+        "agents",
+        "discovery",
+        "tasks",
+        "collaboration",
+        "api",
+        "memory",
+        "retrieval"
+      ],
+      "health_claim": "healthy",
+      "a2a_conformance_claim": "conformant",
+      "relevance_signals": 9,
       "relationship": "candidate_only_uncontacted"
     }
   ]
